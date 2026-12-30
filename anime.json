@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T18:13:32.444Z",
-  "total": 8,
+  "updatedAt": "2026-12-30T18:19:42.028Z",
+  "total": 15,
   "videos": [
     {
       "id": "46owUpi6LTs",
@@ -57,6 +57,55 @@
       "channel": "Crunchyroll en Español",
       "category": "Full Episodes",
       "lang": "es"
+    },
+    {
+      "id": "a4na2opArGY",
+      "title": "DAN DA DAN Opening \"Otonoke\" by Creepy Nuts",
+      "channel": "Crunchyroll",
+      "category": "Openings & Endings",
+      "lang": "jp"
+    },
+    {
+      "id": "GwaRztMaoY0",
+      "title": "JUJUTSU KAISEN Opening | Kaikai Kitan by Eve",
+      "channel": "Crunchyroll",
+      "category": "Openings & Endings",
+      "lang": "jp"
+    },
+    {
+      "id": "v1YojYU5nPQ",
+      "title": "My Hero Academia Season 3 Opening 1 | ODD FUTURE",
+      "channel": "Crunchyroll",
+      "category": "Openings & Endings",
+      "lang": "jp"
+    },
+    {
+      "id": "7aMOurgDB-o",
+      "title": "Tokyo Ghoul Opening | \"Unravel\" by TK from Ling Toshite Sigure",
+      "channel": "Crunchyroll",
+      "category": "Openings & Endings",
+      "lang": "jp"
+    },
+    {
+      "id": "JBqxVX_LXvk",
+      "title": "Fire Force Opening 1 | Inferno by Mrs.GREEN APPLE",
+      "channel": "Crunchyroll",
+      "category": "Openings & Endings",
+      "lang": "jp"
+    },
+    {
+      "id": "8OkpRK2_gVs",
+      "title": "Attack on Titan Opening 1 | Feuerroter Pfeil und Bogen",
+      "channel": "Crunchyroll",
+      "category": "Openings & Endings",
+      "lang": "jp"
+    },
+    {
+      "id": "zVgKnfN9i34",
+      "title": "Naruto Shippuden Opening 16 | Silhouette by KANA-BOON",
+      "channel": "Crunchyroll",
+      "category": "Openings & Endings",
+      "lang": "jp"
     }
   ]
 }
