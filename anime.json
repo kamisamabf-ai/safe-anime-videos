@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T03:59:56.380Z",
-  "total": 261,
+  "updatedAt": "2027-01-02T05:20:05.335Z",
+  "total": 378,
   "videos": [
     {
       "id": "drEyZG1zbS4",
@@ -1827,6 +1827,825 @@
       "title": "Full Anime | \"GACHIAKUTA\" Ep.1~13 | JP Audio with 繁體中文字幕 / Traditional Chinese subs",
       "channel": "Anime Manga Official",
       "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "s8Bg50wbjt8",
+      "title": "💥 Guyver | Season 1 Ep 1-13 | English Dubbed | Full Screen | Anime 2025",
+      "channel": "Sylent Visuals ",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "FFLfs9h_9C8",
+      "title": "Guyver | Season 1 Ep 14-26 | English Dubbed | Full Screen | Anime 2025",
+      "channel": "Sylent Visuals ",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "fXG13B9NuxM",
+      "title": "⚔️ DORORO | Season 1 Ep 1-12 | English Dubbed | Full Screen | Anime 2025",
+      "channel": "Sylent Visuals ",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "MTzknBuUKdk",
+      "title": "DORORO | Season 1 Ep 13-24 | English Dubbed | Full Screen | Anime 2025",
+      "channel": "Sylent Visuals ",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "KtKg9_-e3dE",
+      "title": "Noblesse | Season 1 Ep 1-12 | English Dubbed | Full Screen | Anime 2025",
+      "channel": "Sylent Visuals ",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "bHaed58THg8",
+      "title": "Reincarnated to Save a Collapsing World, He Got GODLIKE Cheat Skills EP 1-12 | Anime 2026 Enlish Dub",
+      "channel": "Cậu Ba My Tạo",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "7zzoRBSpU8w",
+      "title": "Reincarnated as an S-Class Summoner, He Made a Contract with a Goddess EP 1-12 | Anime English Dub",
+      "channel": "MY TẠO706",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "_9o5Me00CUk",
+      "title": "If It's for My Daughter, I'd Even Defeat a Demon Lord | Uchi no Musume no Tame Naraba | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Epic Clips",
+      "lang": "en"
+    },
+    {
+      "id": "FMTIPvgYj3c",
+      "title": "Everyday Life in Another World Full Episode 1-12 | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "en"
+    },
+    {
+      "id": "ScrDJ0JuytQ",
+      "title": "Shinka no Mi | The Fruit of Evolution full episode HD | Season 2 | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "en"
+    },
+    {
+      "id": "Y3uXAl_71MY",
+      "title": "The master of Ragnarök & blesser of einherjar full episodes HD | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "en"
+    },
+    {
+      "id": "4n60YjhCkwg",
+      "title": "Shinka no Mi | The Fruit of Evolution full episode HD | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "en"
+    },
+    {
+      "id": "qld5w-W5t24",
+      "title": "A Journey Through Another World Raising kids while adventuring | Full HD | Full Episode",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "en"
+    },
+    {
+      "id": "YDR71HQALKM",
+      "title": "The Maid's Master | Full HD | Episode 1-12 English Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "2itc0DVtBhk",
+      "title": "The Yakuza's Guide to babysitting | Full HD | Full Episode 1-12 English Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "KTlUaLIuGYs",
+      "title": "How NOT to Summon a Demon Lord | Full HD | Full Episode 1-12 English Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "cOvFiAg0bas",
+      "title": "The Holy Man`s Voyage full episode HD | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "en"
+    },
+    {
+      "id": "3mg8dXrnifM",
+      "title": "My Dog can talk  | Full HD | Full Episode 1-12 English Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "a-CoqwgqrcU",
+      "title": "I've Somehow Gotten Stronger When I Improved My Farm-Related Skills | English Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "idszQ2zYsHk",
+      "title": "Chillin' in Another World with Level 2 Super Cheat Powers_English Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "PcnQKRUYSmA",
+      "title": "The Beginning After the End_Full Episode Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "uU0syK_-KUY",
+      "title": "I Parry Everything | Full HD | Full Episode 1-12 English Dubbed | Anime Realms",
+      "channel": "Anime Realms",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "S-hhsTiUx-M",
+      "title": "Reincarnated in Another World to get Revenge on the Goddess Episodes 1-12 English Dub",
+      "channel": "Nolaww",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "aXM2zrxs32o",
+      "title": "Despised By Everyone Until He Awakened His Powers And Saved Them All | Anime Recap",
+      "channel": "Nolaww",
+      "category": "Epic Clips",
+      "lang": "en"
+    },
+    {
+      "id": "bRr_dTRMEDY",
+      "title": "BERSERK OF GLUTTONY Episode 1-12 English Dubbed",
+      "channel": "Nolaww",
+      "category": "Full Episodes",
+      "lang": "jp"
+    },
+    {
+      "id": "pz1kQkRJ1h4",
+      "title": "Initial D First Stage Act 23 - The Rainy Downhill (Tokyopop English Dub)",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "3Zvzwfa4oCE",
+      "title": "Initial D First Stage Act 15 - Takumi's Fury (Tokyopop English Dub)",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "fYrL-3br200",
+      "title": "Initial D Extra Stage Act 40 - Beyond The Impact Blue (Tokyopop English Dub)",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "xWRLZEe-ma0",
+      "title": "Initial D Extra Stage Act 41 - Sentimental White (Tokyopop English Dub)",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "CuclH0GgefE",
+      "title": "Transformers - The Movie (1986) English Dub 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "IvJINhijMys",
+      "title": "Black Magic M-66 (1987) English Dub 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "uL51Ye5YQWY",
+      "title": "Armitage III Dual Matrix (2001) (English Dub) 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "2JMgc9mSgIo",
+      "title": "Devilman - The Birth (1987) English Dub 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "7Vf7JC0aKG0",
+      "title": "Armitage III Poly Matrix (1996) (English Dub) 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "XSbMS17BIrY",
+      "title": "Dirty Pair The Movie - Project Eden (1986) English Dub 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "Ru2XjzG0sxc",
+      "title": "Battle Royal High School (1987) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "9zjnbENChdc",
+      "title": "Devilman - The Demon Bird (1990) English Dub 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "tyzIq74DpPw",
+      "title": "Puppet Princess (2000) English Dub 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "dhM0FqSwnrk",
+      "title": "Twilight Of The Dark Master (1997) English Dub 1080p",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "oVMpqq2UMDA",
+      "title": "Ghost In The Shell 2 - Innocence (2004) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "mIw5urWMVL0",
+      "title": "3x3 Eyes (1991) English Dub Streamline 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "TyBBbHtWK3Q",
+      "title": "Armitage III (1995) All Episodes English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "EaDONiAbmes",
+      "title": "Grappler Baki - The Ultimate Fighter (1994) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "DGNjez3xLrg",
+      "title": "Harlock Saga - The Ring of the Nibelung (1999) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "R9Vh_C27d-U",
+      "title": "3x3 Eyes - Legend of the Divine Demon (1995) English Dub Streamline 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "KuJwxa2Jbrs",
+      "title": "Casshan Robot Hunter (1993) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "ReqjbcJWl-Y",
+      "title": "Ex-Driver Nina And Rei Danger Zone (2002) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "agPtVL1XS60",
+      "title": "Dominion Tank Police (1989) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "y5yhqHb6ccA",
+      "title": "New Dominion Tank Police (1993) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "5zslVs22A2Y",
+      "title": "Bayonetta - Bloody Fate (2013) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "OLt3_B5I9Fw",
+      "title": "Trigun Badlands Rumble (2010) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "NNt8FeJcEJQ",
+      "title": "Hellsing (2001) All Episodes English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "lfycrgRiT9s",
+      "title": "Babel II (1992) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "cUs3nxlcT4s",
+      "title": "Dirty Pair - Affair On Nolandia (1985) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "0PhvY7SQ1Ik",
+      "title": "Dirty Pair - Flight 005 Conspiracy (1990) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "bLPt49PjOmA",
+      "title": "801 T.T.S. Airbats (1994) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "tmb5-tqu6R8",
+      "title": "Blue Gender (1999) All Episodes English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "N_OX184YJYQ",
+      "title": "Yu Yu Hakusho The Movie - Poltergeist Report (1994) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "k7CKFQoOnMo",
+      "title": "Psycho Diver - Soul Siren (1997) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "SrotJf7_7W4",
+      "title": "Yu Yu Hakusho The Movie - The Golden Seal (1993) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "WYaYEZop0hY",
+      "title": "Dirty Pair Flash (1994) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "GAqdaVvGdpM",
+      "title": "Initial D Extra Stage (2001) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "GfYw-Y52r8s",
+      "title": "Earthian (1989) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "5mO7KTiHaKs",
+      "title": "Initial D Third Stage (2001) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "lTKrGZnb3vY",
+      "title": "Blue Gender - The Warrior (2002) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "Lb0b9Aw9npI",
+      "title": "Hyper Combat Unit Dangaioh (1987) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "TJdHw-FQ25o",
+      "title": "Grenadier The Beautiful Warrior (2004) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "SCwHVXFAms8",
+      "title": "Bio Hunter (1995) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "C-s8vAqTIcA",
+      "title": "Amon - Apocalypse Of Devilman (2000) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "TU9FBsCzT5c",
+      "title": "Infinite Ryvius (1999) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "RnhnYwGDtDE",
+      "title": "Fight! Iczer One (1985) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "SccjhZnpRJY",
+      "title": "Baoh The Visitor (1995) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "LvRNYFEfMSI",
+      "title": "Always My Santa! (2005) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "L0LhLzJ-kvg",
+      "title": "Kimera (1996) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "HwldD3R2MBQ",
+      "title": "Giant Robo - The Day the Earth Stood Still (1992) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "3Hz4yWWUuKw",
+      "title": "Initial D Legend 3 - Dream (2016) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "lw2EnpQ3qcE",
+      "title": "Tekkaman Blade (Part 2) 1992 English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "aQR7aCWgKf8",
+      "title": "Tekkaman Blade (Part 1) 1992 English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "wtrNSobon6U",
+      "title": "Cardcaptor Sakura The Movie (1999) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "mDFu9nS5Pws",
+      "title": "Black Magic M-66 (1987) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "0BPQKW7hdTI",
+      "title": "Cybernetics Guardian (1989) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "gp_g5DTr0Yk",
+      "title": "Hades Project Zeorymer (1998) English & Japanese Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "GBrprOrMgiA",
+      "title": "Tekkaman Blade II (1994) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "2y53XGAgPQc",
+      "title": "Tekkaman Blade OVA's (1993) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "n4kO9tHjkY8",
+      "title": "Robotech Movie - The Untold Story (1986) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "TuR3MoFE5sc",
+      "title": "Robotech - The Shadow Chronicles (2006) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "lApv-qSeM_g",
+      "title": "Kampfer - Fight For Love (2011) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "M4B_nt77Nvs",
+      "title": "Kampfer (2009) All Episodes English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "4W0dtbw6Heo",
+      "title": "Campus Special Investigator Hikaruon (1987) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "ghtnDwPoxyc",
+      "title": "Harmagedon (1983) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "7OQhHOwS2I0",
+      "title": "Parasite Dolls (2003) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "0Iqd6AtmQgQ",
+      "title": "Iczer Girl Iczelion (1994) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "eFJFgx4nbRU",
+      "title": "Angel Densetsu (1996) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "UN9980vTd88",
+      "title": "Baoh The Visitor (1984) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "QQ1iikpGRVw",
+      "title": "Initial D Extra Stage (2001) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "DY9C6rGWPXI",
+      "title": "Early Reins (2003) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "bcXAjdAKBwU",
+      "title": "Devil Hunter Yohko (1990) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "7TJZo59o2t8",
+      "title": "Night Warriors - Darkstalkers Revenge (1997) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "58ZGckBbfXw",
+      "title": "Ninja Gaiden - The Dragon Sword Story (1991) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "ScPp1tajyc4",
+      "title": "Starship Troopers (1988) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "fyIgCsZfQik",
+      "title": "Persona 3 The Movie #1 - Spring Of Birth (2013) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "OB0hqEcUXEU",
+      "title": "Ah! My Goddess The Movie (2002) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "NRFIy6oec6E",
+      "title": "Cleopatra D.C (1989) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "GHzUJH69NHY",
+      "title": "The Guyver - Bio-Booster Armor (1989) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "AUwIo_6hxAs",
+      "title": "Desert Rose  - The Snow Apocalypse (1993) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "hZwVSRjNC8U",
+      "title": "Persona 3 The Movie #3 - Falling Down (2015) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "KNW9cLa-Oxg",
+      "title": "Battle Angel (1993) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "TTUoHgaz1zo",
+      "title": "Le Portrait De Petite Cossette (2004) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "PmDQ--v_kqM",
+      "title": "Nightwalker - The Midnight Detective (1998) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "qIJOEe4DKi0",
+      "title": "Persona 3 The Movie #2 - Midsummer Knight's Dream (2014) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "EjF3ttGGipU",
+      "title": "Persona 3 The Movie #4 - Winter Of Rebirth (2016) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "kuFw6-gvrwg",
+      "title": "Golden Boy (1995) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "h56pOfauNQI",
+      "title": "Ogre Slayer (1994) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "h60M0yf05zQ",
+      "title": "The Gokusen (2004) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "_VKyh5w8nH4",
+      "title": "Mighty Space Miners (1994) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "yXlx7JTAE2s",
+      "title": "Shadow Skill OVA (1995) English Dub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
+      "lang": "jp"
+    },
+    {
+      "id": "fx3A3kNHWhU",
+      "title": "New Hurricane Polymar (1996) English Sub 4K",
+      "channel": "Retro Anime World",
+      "category": "Epic Clips",
       "lang": "jp"
     }
   ]
